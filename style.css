@@ -43,6 +43,7 @@ nav a{
   text-decoration: none;
 }
 
+ /* accueil */
 /* carte */
 nav a[aria-current="page"]{
   background: #dcebe5;
@@ -82,6 +83,24 @@ nav a[aria-current="page"]{
     
 }
 
+.boutton_accueil{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    background-color: #78A8A0;
+    size:50px;
+    padding:0.8em 2em;
+    font-family: inherit;
+    font-size:1.2em;
+    font-weight:bold;
+    letter-spacing: 2px;
+    color: #fff;
+    border-color: #293d30;
+    border-radius: 25px;
+}
+/*a propos*/
+
 .texte-superpose{
     position:absolute;
     top:40%;
@@ -89,3 +108,32 @@ nav a[aria-current="page"]{
     transform:translate(-50%, -50%);
     color: white;
 }
+
+/*nom des map*/
+
+.texte_carte{
+   flex:1;
+  background: #b9d1cc;
+  border-radius:30px;
+  padding:20px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.toutes-carte{
+  margin-left: 30px;
+  margin-right: 30px;
+  
+}
+
+
+
+/*triche*/
+
+.text-triche{
+ flex:1;
+  background: #b9d1cc;
+  border-radius:30px;
+  padding:20px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
