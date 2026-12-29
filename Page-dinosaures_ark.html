@@ -2,8 +2,12 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Delius&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <title>Guide Ark: Survival Evolved</title>
+  <title>Guide des Dinosaures</title>
 </head>
 <body>
     <header>
@@ -12,7 +16,7 @@
         <ul>
             <li><a href="index.html">Accueil</a></li>
             <li><a href="Page-guide_ark.html">Guide de survie</a></li>
-            <li><a href="Page-dinosaures_ark.html">Dinosaures</a></li>
+            <li><a href="Page-dinosaures_ark.html" aria-current="page">Dinosaures</a></li>
             <li><a href="Page-triche_ark.html">Commandes triche</a></li>
             <li><a href="Page-a_propos.html">A propos</a></li>
         </ul>
@@ -20,14 +24,14 @@
     </header>
 
     <main>
-   <div class="banniere">
+        <section class="banniere">
             <img src="images/guide_de_survie.jpg" alt="">
             <h1>Guide des<br>Dinosaures</h1>
-        </div>
+        </section>
 
         <article class="dino">
             <img src="images/spinosaure.png" alt="Spinosaure">
-            <div class="dino-texte">
+            <section class="dino-texte">
                 <h2>Spinosaure</h2>
                 <p>Grand dinosaure carnivore <strong>semi-aquatique</strong>, reconnaissable à sa <strong>voile dorsale</strong>. Excellent nageur et puissant combattant, il est surtout utile dans l'eau et sur les berges.</p>
                 <p><strong>Où le trouver :</strong> près des rivières, marais et côtes (sur The Island, surtout dans les marécages et le long des cours d'eau).</p>
@@ -39,12 +43,12 @@
                     <li>Nourrissez-le de viande ou de poisson crus, de préférence « prime » pour aller plus vite.</li>
                     <li>Protégez-le des prédateurs jusqu'à la fin de l'apprivoisement.</li>
                 </ol>
-            </div>
+            </section>
         </article>
 
         <article class="dino inverse">
             <img src="images/loutre.jpg" alt="Loutre">
-            <div class="dino-texte">
+            <section class="dino-texte">
                 <h2>Loutre</h2>
                 <p>La <strong>loutre</strong> est une petite créature adorable, ajoutée au jeu à sa sortie complète en 2017. Elle est faible au combat mais très utile.</p>
                 <p><strong>Où la trouver :</strong> près des rivières, des lacs et des plages. Sur The Island, les zones de rivières et de côtes sont les plus sûres. Elle existe aussi sur d'autres cartes, y compris dans des zones froides.</p>
@@ -57,12 +61,12 @@
                     <li>Il est plus facile d'être deux : l'un apporte le poisson, l'autre suit la loutre.</li>
                 </ol>
                 <p><strong>Utilité :</strong> elle protège du froid et de la chaleur quand on la porte sur l'épaule. Elle peut aussi récolter du poisson et trouver des perles.</p>
-            </div>
+            </section>
         </article>
 
         <article class="dino">
             <img src="images/penguin.jpg" alt="Le Kairuku">
-            <div class="dino-texte">
+            <section class="dino-texte">
                 <h2>Le Kairuku</h2>
                 <p>Surnommé « le manchot », ce petit oiseau marin docile est inspiré d'un manchot préhistorique, le <em>Kairuku waitaki</em>. Ajouté en novembre 2015 pendant l'accès anticipé, il est très fragile et inutile au combat, mais adorable.</p>
                 <p><strong>Où le trouver :</strong> dans le biome neigeux et sur les côtes glacées (au nord sur The Island). Prévoyez des vêtements chauds.</p>
@@ -73,15 +77,16 @@
                     <li>Une fois endormi, nourrissez-le de poisson (idéal), de viande crue ou cuite, ou de croquettes de base.</li>
                     <li>Surveillez sa torpeur et gardez des narcotiques sur vous.</li>
                 </ol>
-            </div>
+            </section>
         </article>
-        </main>
-    
-<footer>
-   <a class="logo" img src="/image.png" alt="logo ARK"></a>
-    <nav aria-label="Pied de page">
-      <a href="#a_propos_contact">A propos/Contact</a> 
-      <a href="#mention_légales">Mentions légales</a>   
-    </nav>
-</footer>
+    </main>
+
+    <footer>
+        <a class="logo" href="index.html"><img src="images/logo.png" alt="logo ARK"></a>
+        <nav aria-label="Pied de page">
+            <a href="Page-a_propos.html">A propos/Contact</a>
+            <a href="#mention_légales">Mentions légales</a>
+        </nav>
+    </footer>
+</body>
 </html>
