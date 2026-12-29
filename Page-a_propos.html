@@ -2,17 +2,15 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <title>A propos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Delius&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-</head>
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="utf-8">
-  <title>Guide Ark: Survival Evolved</title>
+  <title>A propos</title>
 </head>
 
-<body>
+<body class="page-apropos">
     <header>
         <a class="logo" href="index.html"><img src="images/logo.png" alt="logo ARK"></a>
         <nav aria-label="Navigation principale">
@@ -21,21 +19,26 @@
             <li><a href="Page-guide_ark.html">Guide de survie</a></li>
             <li><a href="Page-dinosaures_ark.html">Dinosaures</a></li>
             <li><a href="Page-triche_ark.html">Commandes triche</a></li>
-            <li><a href="Page-a_propos.html">A propos</a></li>
+            <li><a href="Page-a_propos.html" aria-current="page">A propos</a></li>
         </ul>
         </nav>
     </header>
     
 
-<main>
 
-    <h1> Groupe n°7</h1>
 
-     <div class="cartes">
+    <h1>Groupe n°7</h1>
+
+    <section class="carte carte-sujet">
+      <h2>Sujet du site :</h2>
+      <p>Notre site s’adresse principalement aux nouveaux joueurs de ARK qui souhaitent découvrir le jeu et apprendre à y jouer plus facilement. Il leur permettra de trouver des conseils et des astuces pour bien débuter, comprendre les mécaniques du jeu, apprivoiser les dinosaures et survivre.</p>
+    </section>
+
+     <section class="cartes">
 
     <article class="carte">
       <h2>Carvalho Mélissa</h2>
-      <p>TD1 TP1<br>Bac STI2D / première tronc commun puis terminal (Architecture et construction)</p>
+      <p>TD1 TP1<br>Bac STI2D / première tronc commun puis terminale (Architecture et construction)</p>
       <p>Adresse mail universitaire :<br>
         <a href="mailto:melissa.carvalho@iut-tarbes.fr">melissa.carvalho@iut-tarbes.fr</a></p>
       <p>Auto évaluation :</p>
@@ -47,7 +50,7 @@
 
     <article class="carte">
       <h2>Daguzan Sofia</h2>
-      <p>TD1 TP2<br>Bac STI2D / première tronc commun puis terminal ITEC (Innovation Technologique et Éco-Conception)</p>
+      <p>TD1 TP2<br>Bac STI2D / première tronc commun puis terminale ITEC (Innovation Technologique et Éco-Conception)</p>
       <p>Adresse mail universitaire :<br>
         <a href="mailto:sofia.daguzan@iut-tarbes.fr">sofia.daguzan@iut-tarbes.fr</a></p>
       <p>Auto évaluation :</p>
@@ -68,17 +71,20 @@
         <li>CSS : intermédiaire</li>
       </ul>
     </article>
+    </section>
 
-      <section class="liens">
+        <section class="liens">
             <p><a href="https://github.com/daguzansofia/groupe7-dev">lien github</a></p>
-            <p><a href="https://docs.google.com/spreadsheets/d/1hBTeUQEylP1b-9XjhkmdJ1xIg4tQIpmY_M5GtPRWo5Y/edit?usp=sharing">lien Planning Dev</a></p>
+            <p><a href="https://docs.google.com/spreadsheets/d/1jVOjGwWFUHKWE6a-ltEKal_ll4QUuCNWXqy2SswrzR4/edit?usp=sharing">lien Planning Dev</a></p>
             <p><a href="https://www.figma.com/design/xLwKbCPVd3K1OlypCFGKrS/DEV---Robert?node-id=0-1&t=0SbjtfsI4YBduXgB-1">lien maquette</a></p>
         </section>
-  </main>
-  <footer>
-   <a class="logo" img src="/image.png" alt="logo ARK"></a>
-    <nav aria-label="Pied de page">
-      <a href="#a_propos_contact">A propos/Contact</a> 
-      <a href="#mention_légales">Mentions légales</a>   
-    </nav>
-</footer>
+
+    <footer>
+        <a class="logo" href="index.html"><img src="images/logo.png" alt="logo ARK"></a>
+        <nav aria-label="Pied de page">
+            <a href="Page-a_propos.html">A propos/Contact</a>
+            <a href="#mention_légales">Mentions légales</a>
+        </nav>
+    </footer>
+</body>
+</html>
