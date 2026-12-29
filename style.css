@@ -517,6 +517,7 @@ footer nav a:hover{ text-decoration: underline; }
 
 /*vidéo*/
 .bande-video{
+  margin: 0;
   background: #7aa8a1;
   padding: 10px;
 }
